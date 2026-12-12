@@ -1,0 +1,43 @@
+{
+  "id": "guia-de-campo-para-comprender-el-error-humano",
+  "title": "Guía de campo para comprender el error humano",
+  "author": "Sidney Dekker",
+  "category": "seguridad",
+  "minutes": 15,
+  "description": "Un texto de referencia en seguridad laboral y prevención de accidentes. Dekker propone dejar de ver el error humano como la causa de los accidentes y empezar a verlo como un síntoma de problemas más profundos en el sistema.",
+  "ideas": [
+    {
+      "title": "Dos maneras de ver el error humano",
+      "text": "Dekker distingue dos enfoques. La visión antigua considera que el error humano es la causa de los accidentes. Según ella, los sistemas son seguros por diseño, y los problemas aparecen porque algunas personas son descuidadas, distraídas o incompetentes. La solución, entonces, es encontrar al culpable, sancionarlo, capacitarlo de nuevo o escribir más normas.\n\nLa visión nueva propone lo contrario: el error humano no es la causa, sino un síntoma. Las personas cometen errores porque trabajan en sistemas imperfectos, con presiones de tiempo, recursos limitados, objetivos que se contradicen, procedimientos poco claros y herramientas mal diseñadas. El error muestra dónde el sistema es frágil.\n\nEsta diferencia cambia por completo lo que una organización hace después de un incidente. Con la visión antigua, se castiga y se pasa la página, hasta que otra persona comete el mismo error. Con la visión nueva, se investiga qué condiciones hicieron posible el error y se corrigen.\n\nPara quien estudia prevención de riesgos, este cambio de enfoque es fundamental: la seguridad no se logra buscando personas perfectas, sino diseñando sistemas que toleren a personas imperfectas."
+    },
+    {
+      "title": "El sesgo retrospectivo: después todo parece obvio",
+      "text": "Después de un accidente, quienes investigan conocen el resultado. Saben qué pasó al final y pueden ver con claridad la cadena de hechos que llevó al desenlace. Desde esa posición, los errores parecen evidentes: ¿cómo no se dieron cuenta?, ¿por qué no hicieron lo obvio?\n\nDekker llama a esto sesgo retrospectivo. Las personas que estaban en la situación no conocían el final. Para ellas, el futuro era incierto, la información era incompleta y las señales de peligro estaban mezcladas con muchas otras señales normales. Lo que hoy parece claro, en ese momento era ambiguo.\n\nRelacionado está el sesgo de resultado: juzgamos una decisión según cómo terminó. Si alguien toma un atajo y no pasa nada, nadie lo cuestiona. Si toma el mismo atajo y ocurre un accidente, se le considera negligente. Pero la decisión fue la misma.\n\nEl autor recomienda una disciplina mental al investigar: evitar frases como «debería haber», «no prestó atención» o «falló en», que juzgan desde afuera. En su lugar, reconstruir la situación tal como la vivieron los involucrados, con la información que tenían en ese momento."
+    },
+    {
+      "title": "Ver desde adentro: tenía sentido para ellos",
+      "text": "Una de las ideas centrales de Dekker es que las personas hacen lo que tiene sentido para ellas en ese momento, según sus objetivos, su conocimiento y el lugar hacia donde estaba dirigida su atención. Casi nadie va a trabajar con la intención de equivocarse o de lastimarse. Si alguien hizo algo que después resultó un error, la pregunta útil no es por qué falló, sino por qué su decisión le pareció razonable.\n\nPara responderla, hay que reconstruir el contexto. ¿Qué información tenía disponible? ¿Qué presiones existían, como tiempo, metas de productividad o falta de personal? ¿Qué le habían enseñado? ¿Qué hacían habitualmente sus compañeros? ¿Qué herramientas tenía y cómo funcionaban?\n\nCuando se hace este ejercicio, muchas veces se descubre que el error era casi inevitable: el procedimiento no contemplaba esa situación, el equipo estaba mal señalizado o la costumbre del grupo era hacerlo así.\n\nPara un supervisor, esto implica entrevistar a los involucrados con curiosidad y sin acusar. Si un agente no reportó una novedad, quizá el formato era confuso o nadie le había explicado su importancia."
+    },
+    {
+      "title": "La deriva hacia el fallo",
+      "text": "Dekker describe cómo los sistemas se vuelven peligrosos de manera gradual, sin que nadie lo note. Lo llama deriva hacia el fallo. Las organizaciones funcionan bajo presión constante por hacer más con menos: menos tiempo, menos personal, menos presupuesto. Ante esa presión, las personas encuentran pequeños atajos que les permiten cumplir.\n\nCada atajo, al principio, parece inofensivo. Se omite un paso del procedimiento, se hace una ronda más corta, se deja de revisar algo que nunca falla. Como no pasa nada, el atajo se vuelve costumbre y luego la nueva normalidad. Con el tiempo, el margen de seguridad se reduce sin que nadie haya tomado una decisión consciente de hacerlo. Este fenómeno también se conoce como normalización de la desviación.\n\nEl problema es que los accidentes ocurren justamente cuando varias de esas pequeñas desviaciones se combinan en un mal día. Y entonces todos se sorprenden.\n\nPara prevenir la deriva, el autor recomienda observar el trabajo real, no solo el trabajo descrito en los manuales. Preguntar a los trabajadores qué atajos usan y por qué, sin castigarlos, revela dónde el sistema está perdiendo margen."
+    },
+    {
+      "title": "Cultura justa en lugar de cultura de culpa",
+      "text": "Cuando una organización castiga a quien comete errores, el resultado previsible es que las personas dejan de reportarlos. Esconden los incidentes menores, maquillan los informes y evitan hablar de los problemas. La organización pierde así su fuente más valiosa de información sobre riesgos, y los errores siguen ocurriendo hasta que uno se vuelve grave.\n\nDekker propone construir una cultura justa. No es una cultura sin responsabilidad, sino una en la que las personas pueden reportar errores y casi accidentes sin miedo a ser castigadas injustamente, porque saben que la información se usará para aprender. La responsabilidad se entiende hacia adelante: qué vamos a cambiar para que no vuelva a pasar, y no solo quién tiene la culpa.\n\nEl autor reconoce que hay situaciones de conducta temeraria o malintencionada que deben tratarse de otra forma. Pero advierte que son muchas menos de las que se suele creer, y que la línea entre error y negligencia la deben trazar personas que entiendan el trabajo real.\n\nUn equipo de seguridad que reporta con confianza los casi accidentes es un equipo que previene los accidentes reales."
+    },
+    {
+      "title": "Investigar para aprender: preguntar cómo, no quién",
+      "text": "Dekker ofrece orientación práctica para investigar incidentes. La primera recomendación es cambiar la pregunta: en lugar de quién se equivocó, preguntar cómo ocurrió y qué condiciones lo hicieron posible. Esta pregunta abre la investigación hacia el sistema y evita detenerse en el primer culpable visible.\n\nSugiere reconstruir una línea de tiempo detallada, desde el punto de vista de los involucrados, identificando qué sabían, qué veían y qué metas tenían en cada momento. También recomienda buscar los factores organizacionales: diseño de procedimientos, carga de trabajo, capacitación, comunicación entre áreas, equipamiento y presiones de la gerencia.\n\nEl autor critica las recomendaciones vacías que suelen cerrar los informes, como «tener más cuidado», «reforzar la capacitación» o «recordar el procedimiento». Estas medidas rara vez cambian algo. Las recomendaciones útiles modifican el sistema: rediseñar una tarea, mejorar la señalización, ajustar turnos, simplificar un formulario o añadir una barrera física.\n\nFinalmente, insiste en compartir lo aprendido con todo el equipo. Un incidente bien investigado y comunicado se convierte en una lección que protege a muchos."
+    }
+  ],
+  "quote": "El error humano no es el final de la investigación: es el punto de partida.",
+  "apply": [
+    "En tu próximo informe de incidente, reemplaza «el agente no prestó atención» por una descripción de las condiciones que influyeron.",
+    "Entrevista a los involucrados con la pregunta: «¿qué hizo que esa decisión tuviera sentido en ese momento?».",
+    "Pregunta a tu equipo qué atajos usan en el trabajo diario y por qué, sin sancionar las respuestas.",
+    "Crea un registro de casi accidentes y reconoce públicamente a quienes reportan.",
+    "Evita recomendaciones como «tener más cuidado»; propone cambios concretos en procesos, señalización o equipos.",
+    "Usa este enfoque en tus estudios de Prevención de Riesgos Laborales para analizar casos reales."
+  ]
+}
