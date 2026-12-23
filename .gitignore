@@ -4,6 +4,7 @@ dev-dist
 .env
 .env.local
 .vercel
-.env.*
-!.env.example
-*.tsbuildinfo
+leadpath.zip
+leadpath.zip
+leadpath.bundle
+capturas/
